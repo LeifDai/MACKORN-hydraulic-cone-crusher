@@ -1,7 +1,7 @@
 {
   "schema": "mackorn-cloud-heartbeat/1",
   "first_at": "2026-10-15T18:54:19.695Z",
-  "total_beats": 164,
+  "total_beats": 165,
   "beats": [
     {
       "at": "2026-10-15T18:54:19.695Z",
@@ -1806,7 +1806,18 @@
       "version": "0.2.2",
       "pdca_rounds": 93,
       "last_check": "R93"
+    },
+    {
+      "at": "2026-12-13T06:18:26.674Z",
+      "run": "460",
+      "event": "schedule",
+      "tools": 29,
+      "lessons": 91,
+      "gates": 79,
+      "version": "0.2.2",
+      "pdca_rounds": 93,
+      "last_check": "R93"
     }
   ],
-  "last_at": "2026-12-12T14:18:21.518Z"
+  "last_at": "2026-12-13T06:18:26.674Z"
 }
