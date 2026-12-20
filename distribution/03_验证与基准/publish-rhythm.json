@@ -1,6 +1,6 @@
 {
   "schema": "mackorn-publish-rhythm/1",
-  "generated": "2026-12-19T21:09:08.977Z",
+  "generated": "2026-12-20T00:42:25.595Z",
   "rules": {
     "check_every_days": 3,
     "must_publish_within_days": 7
@@ -17,12 +17,12 @@
     "error": null,
     "latest": "0.2.2",
     "published_at": "2026-10-18T15:08:54.591Z",
-    "days_since": 62.25,
+    "days_since": 62.4,
     "local_version": "0.2.2",
     "version_pending": false
   },
   "effective_channel": "npm",
-  "effective_days": 62.25,
+  "effective_days": 62.4,
   "days_since_publish": null,
   "changed_since_publish": {
     "count": 325,
