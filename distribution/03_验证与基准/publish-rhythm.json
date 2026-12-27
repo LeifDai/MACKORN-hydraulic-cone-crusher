@@ -1,6 +1,6 @@
 {
   "schema": "mackorn-publish-rhythm/1",
-  "generated": "2026-12-27T05:13:51.280Z",
+  "generated": "2026-12-27T13:00:53.769Z",
   "rules": {
     "check_every_days": 3,
     "must_publish_within_days": 7
@@ -12,22 +12,22 @@
     "error": null
   },
   "last_commit": {
-    "sha": "25dadb3",
-    "date": "2026-12-26T23:34:37Z",
-    "message": "chore(nightly): 云端自迭代 2026-12-26 23:34 [skip ci]"
+    "sha": "2de9ff8",
+    "date": "2026-12-27T05:13:56Z",
+    "message": "chore(nightly): 云端自迭代 2026-12-27 05:13 [skip ci]"
   },
   "npm": {
     "reachable": true,
     "error": null,
     "latest": "0.2.2",
     "published_at": "2026-10-18T15:08:54.591Z",
-    "days_since": 69.59,
+    "days_since": 69.91,
     "local_version": "0.2.2",
     "version_pending": false
   },
   "effective_channel": "github",
-  "effective_days": 0.24,
-  "days_since_publish": 0.24,
+  "effective_days": 0.32,
+  "days_since_publish": 0.32,
   "changed_since_publish": {
     "count": 325,
     "files": [
@@ -94,7 +94,7 @@
     ]
   },
   "verdict": "HEALTHY",
-  "action": "节奏正常：最近一次发布经 github（0.2 天前）。本轮无需推送。",
+  "action": "节奏正常：最近一次发布经 github（0.3 天前）。本轮无需推送。",
   "how_to_push": [
     "方式 A（推荐，不需要 git）：",
     "  node tools/finish_all.mjs --write --token ghp_xxx",
