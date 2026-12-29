@@ -1,6 +1,6 @@
 {
   "schema": "mackorn-publish-rhythm/1",
-  "generated": "2026-12-28T16:07:37.162Z",
+  "generated": "2026-12-29T00:44:16.385Z",
   "rules": {
     "check_every_days": 3,
     "must_publish_within_days": 7
@@ -12,22 +12,22 @@
     "error": null
   },
   "last_commit": {
-    "sha": "f302b33",
-    "date": "2026-12-28T05:47:32Z",
-    "message": "chore(nightly): 云端自迭代 2026-12-28 05:47 [skip ci]"
+    "sha": "df97b13",
+    "date": "2026-12-28T16:07:43Z",
+    "message": "chore(nightly): 云端自迭代 2026-12-28 16:07 [skip ci]"
   },
   "npm": {
     "reachable": true,
     "error": null,
     "latest": "0.2.2",
     "published_at": "2026-10-18T15:08:54.591Z",
-    "days_since": 71.04,
+    "days_since": 71.4,
     "local_version": "0.2.2",
     "version_pending": false
   },
   "effective_channel": "github",
-  "effective_days": 0.43,
-  "days_since_publish": 0.43,
+  "effective_days": 0.36,
+  "days_since_publish": 0.36,
   "changed_since_publish": {
     "count": 325,
     "files": [
